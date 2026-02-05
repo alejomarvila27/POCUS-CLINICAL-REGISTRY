@@ -1,0 +1,5 @@
+{
+  "name": "POCUS Clinical Registry - Renal Colic",
+  "description": "A professional and intuitive digital form for medical professionals to register Point-of-Care Ultrasound (POCUS) evaluations for renal colic patients, featuring structured data entry and CSV export for Excel integration.",
+  "requestFramePermissions": []
+}
